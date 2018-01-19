@@ -1,5 +1,3 @@
-# Installation
-
 __Python3 is required to run the bot__
 
 ## Windows
