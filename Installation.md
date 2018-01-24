@@ -23,3 +23,11 @@ pip install -r requirements.txt
 13. Run the run.py
 
 ## Linux
+1.  Install ffmpeg
+```text
+sudo apt-get install libav-tools
+```
+2. Install the opus audio codec
+```text
+sudo apt-get install opus-tools
+```
