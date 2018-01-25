@@ -3,6 +3,7 @@
 |Property|Type|Required|Description|
 |:-------|:--:|:------:|:----------|
 |host|string|yes|The ip address of the mumble server.|
+|port|int|no|The port of the mumble server. (default=64738)|
 |username|string|yes|The username which the bot should have.|
 |password|string|no|The password of the server.|
 |default_channel|no|string/int|The channel to which the bot should automatically switch after connecting. Can be either the channel ID or the name.|
